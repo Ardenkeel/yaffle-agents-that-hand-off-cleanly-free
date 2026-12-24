@@ -15,10 +15,11 @@ Two writers in one file will lose work sooner or later.
 
 1. Split the task so that each file has one writer.
 2. Record owner, file and start time before anyone writes.
-3. Everyone else may read. They send a request to the owner for a change.
-4. When finished, the owner records the final version and lets go of the file.
-5. If an owner goes silent, first confirm that it has stopped, then record the new owner. The start page says how to see that.
-6. Join the parts in a separate step with its own owner.
+3. No shared list? First look for a small text file with an owner's name beside the work. If there is none, put one there with your name and the start time. This is an agreement and not a lock: it only works if everybody looks first. In a folder that several computers sync, let one person decide who gets which file.
+4. Everyone else may read. They send a request to the owner for a change.
+5. When finished, the owner records the final version and lets go of the file. If you used a small text file, add the end time and move it to a folder named "finished".
+6. If an owner goes silent, first confirm that it has stopped, then record the new owner. The start page says how to see that.
+7. Join the parts in a separate step with its own owner.
 
 ## The check
 

@@ -18,7 +18,9 @@ A report that says "done" is a claim. Look at the result itself before you pass 
 3. Choose the claim that would hurt most if it were wrong, and check it yourself at the source.
 4. Run any check again that the report says was run.
 5. Test the check itself on a copy. Put in one mistake, for example delete a row or change a time, and confirm that the check finds it. Leave the real result alone.
-6. Report what you checked and what you did not.
+6. Look for what nobody asked for. Compare the list of changed files with the request. If you have no list, ask for one and sort the folder by the date of the last change. A changed limit, price or check that nobody asked for goes back, even if the report mentions it, unless the person who may decide has said yes.
+7. Send everything that failed back in one list: what you expected, what is there and where. Then repeat those checks.
+8. Report what you checked and what you did not.
 
 ## The check
 
